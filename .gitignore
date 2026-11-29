@@ -1,17 +1,17 @@
-# Gradle / Android
+# Gradle / 构建产物
 .gradle/
 build/
+app/build/
 local.properties
-.idea/
 *.iml
-captures/
-.externalNativeBuild/
-.cxx/
+.idea/
 
-# 产物
+# 原生构建中间目录
+app/.cxx/
+.cxx/
+app/src/main/cpp/lame/
+
+# 产物二进制（走 Release 上传，不进 Git）
 *.apk
 *.aab
 *.zip
-
-# LAME 第三方源码（体积大，自行下载）
-app/src/main/cpp/lame/
