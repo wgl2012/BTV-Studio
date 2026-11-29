@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BTV Studio</string>
+    <string name="scan_root">Root 全盘扫描</string>
+    <string name="scan_manual">手动选择</string>
+    <string name="start_convert">开始转换</string>
+    <string name="settings">设置</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_bili" android:title="B 站缓存导出" />
+    <item android:id="@+id/action_concat" android:title="文件拼接" />
+    <item android:id="@+id/action_history" android:title="历史记录" />
+    <item android:id="@+id/action_tasks" android:title="转换任务" />
+    <item android:id="@+id/action_settings" android:title="设置" />
+    <item android:id="@+id/action_help" android:title="使用说明" />
+</menu>
